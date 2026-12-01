@@ -89,7 +89,7 @@ The six selected public PRs below were submitted through the MMZ account: three 
 | **Projects & provenance** | [Public project directory](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) — upstream sources, maturity, and release locations |
 | **Desktop software** | [Remote Commander Browser — organization fork](https://github.com/TandemVector-Labs/remote-commander-browser-fork) · [Appearance Studio Core — organization fork](https://github.com/TandemVector-Labs/AppearanceStudio-Core-fork) |
 | **Developer tools** | [ChatGPT Remote Commander — shared fork](https://github.com/TandemVector-Labs/ChatGPTRemoteCommander) · [original upstream](https://github.com/GOD13emad/ChatGPTRemoteCommander) |
-| **Collaboration & security** | [Contributing](https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md) · [Governance](https://github.com/TandemVector-Labs/.github/blob/main/GOVERNANCE.md) · [Security](https://github.com/TandemVector-Labs/.github/blob/main/SECURITY.md) |
+| **Collaboration & security** | [Contributing](https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md) · [Governance](https://github.com/TandemVector-Labs/.github/blob/main/GOVERNANCE.md) · [Local CI & review policy](https://github.com/TandemVector-Labs/.github/blob/main/LOCAL_CI_POLICY.md) · [Security](https://github.com/TandemVector-Labs/.github/blob/main/SECURITY.md) |
 
 These links describe **shared organizational work**, not a claim that I personally authored every listed project. The personal repositories remain the original Git upstreams and existing official release locations where documented. Each project has its own license, current acceptance status, and supported platforms.
 
