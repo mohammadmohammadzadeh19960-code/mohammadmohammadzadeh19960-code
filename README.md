@@ -2,7 +2,7 @@
   <img src="assets/mmz-profile-approved-20261030.webp" alt="MMZ — Mechanical Engineering, Research & Development, TandemVector Labs" width="100%">
 </p>
 
-# MMZ
+# Mohammad Mohammadzadeh (MMZ)
 
 <table>
 <tr>
@@ -10,9 +10,9 @@
   <img src="https://avatars.githubusercontent.com/u/332195122?v=4" width="128" alt="MMZ — current public GitHub profile avatar">
 </td>
 <td valign="middle">
-  <strong>Mechanical Engineering · PhD Research</strong><br>
-  Research &amp; Development · Technical Collaboration · Reproducible Engineering<br><br>
-  Working across engineering research and shared technical projects, with an emphasis on responsible collaboration and evidence-based development.<br><br>
+  <strong>Mechanical Engineer | PhD Candidate in Mechanical Engineering</strong><br>
+  R&amp;D Researcher · Dynamics &amp; Control · Robotics · Multiphysics Simulation · Applied AI<br><br>
+  Doctoral research at Tarbiat Modares University; PhD studies at Semnan University; mechanical R&amp;D research at Pedasys.<br><br>
   <a href="https://github.com/TandemVector-Labs">TandemVector Labs</a> ·
   <a href="https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md">Explore projects</a> ·
   <a href="https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
@@ -23,11 +23,35 @@
 
 ## About
 
-My focus is PhD-level mechanical engineering research, with an interest in **research and development** and collaborative technical work. Alongside [Aliakbar Emadoddin](https://github.com/GOD13emad), I am one of the two GitHub organization owners of **[TandemVector Labs](https://github.com/TandemVector-Labs)**.
+I am a mechanical engineer and PhD candidate specializing in **dynamics, control and vibration**, with research experience in rehabilitation robotics, industrial simulation, mechanical design and data-driven engineering. My personal engineering portfolio is presented below, separately from my collaborative software work. Alongside [Aliakbar Emadoddin](https://github.com/GOD13emad), I am one of the two GitHub organization owners of **[TandemVector Labs](https://github.com/TandemVector-Labs)**.
 
 Our shared portfolio brings together engineering research, developer tooling, desktop experiences, and connectivity software. We emphasize reproducible work, clear technical documentation, responsible collaboration, and honest statements about project maturity.
 
-## Selected verified public contributions
+## Personal engineering & research portfolio
+
+Selected projects from my mechanical engineering, doctoral research and industrial R&D experience. Research descriptions are provided at a portfolio level; proprietary models, code, experimental data and unpublished results are not distributed here.
+
+| Project | Engineering scope | Methods & tools |
+| :--- | :--- | :--- |
+| **EXOPED — obstacle-adaptive trajectory planning** (ongoing doctoral research) | Integrating obstacle geometry with an existing motion planner and evaluating lower-limb exoskeleton trajectories in simulation. | MATLAB, Simulink, Gazebo, Minimum Angular Acceleration |
+| **Kinect v2 — 3D environmental perception** | RGB-D sensor calibration, obstacle segmentation and estimation of obstacle dimensions, distance and position. | Kinect v2, RGB-D image processing, computer vision |
+| **Tilting-pad thrust bearing — multiphysics simulation** (ongoing research) | Six-pad bearing modeling and analysis of lubricant-film pressure, thickness and thermal behavior. | COMSOL Multiphysics, numerical modeling, tribology |
+| **Intelligent bearing fault diagnosis** (ongoing research) | Investigation of thermal, lubrication, wear and erosion faults using simulated features and data-driven diagnostic methods. | Feature extraction, ANN, acoustic-emission analysis |
+| **Robot dynamics, control and force estimation** | MSc thesis and robotics research on multilink dynamics, nonlinear disturbance observers, adaptive control and bilateral force-feedback simulation. | MATLAB/Simulink, NDOB, adaptive control |
+| **Iranian vehicle driving-cycle development** | Analysis of real-world driving data and construction of representative driving cycles; contribution to published research datasets. | K-means, PAM, Markov transition matrices, data analysis |
+| **Non-invasive glucose sensing** | Conceptual engineering design explored in the Shahid Babaei program. | Concept development, engineering design |
+| **Cement plant automation** | PLC logic design and process simulation in a course project. | PLC, STEP 7 |
+| **Chiller and mechanical component design** | 3D assemblies, manufacturing drawings, manufacturability and production-cost considerations. | CATIA, CAD, mechanical design |
+
+### Technical toolkit
+
+**Robotics & control:** MATLAB, Simulink, dynamics, kinematics, NDOB, adaptive control · **Simulation & CAD:** COMSOL Multiphysics, Abaqus, CATIA, AutoCAD · **Data & perception:** Python, R, RGB-D, clustering, ANN · **Engineering automation:** PLC, STEP 7, Git, GitHub, software testing.
+
+## TandemVector Labs — collaborative software work
+
+The following contributions and shared repositories are distinct from my personal engineering research portfolio.
+
+### Selected verified public contributions
 
 The six selected public PRs below were submitted through the MMZ account: three merged into main and three into feature or QA integration branches. The merge destinations are distinguished in the individual descriptions.
 
@@ -101,7 +125,7 @@ The organization currently uses the GitHub handle `TandemVector-Labs`, with the 
 
 ## فارسی
 
-من **MMZ**، فعال در پژوهش‌های دکتری مهندسی مکانیک با تمرکز حرفه‌ای بر **پژوهش و توسعه** و همکاری‌های فنی هستم. به همراه [علی‌اکبر عمادالدین](https://github.com/GOD13emad) در مدیریت مشترک [TandemVector Labs](https://github.com/TandemVector-Labs) مشارکت دارم.
+من **محمد محمدزاده (MMZ)**، مهندس مکانیک و دانشجوی دکتری مهندسی مکانیک، گرایش دینامیک، کنترل و ارتعاشات هستم. در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم و پژوهشگر تحقیق‌وتوسعه شرکت پداسیس هستم. پروژه‌های شخصی من شامل رباتیک توانبخشی و EXOPED، بینایی ماشین و Kinect v2، شبیه‌سازی و عیب‌یابی یاتاقان تراست تیلتینگ‌پد، کنترل و تخمین نیروی ربات، تحلیل سیکل رانندگی، اتوماسیون صنعتی و طراحی مکانیکی است. همکاری نرم‌افزاری تیمی در بخش جداگانه سازمان معرفی شده است. به همراه [علی‌اکبر عمادالدین](https://github.com/GOD13emad) در مدیریت مشترک [TandemVector Labs](https://github.com/TandemVector-Labs) مشارکت دارم.
 
 برای آشنایی با پروژه‌ها و وضعیت واقعی نسخه‌ها، [فهرست پروژه‌های عمومی](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) را ببینید. مالکیت کد، مجوزها و مرجع انتشار هر پروژه در مستندات خودش مشخص است.
 
