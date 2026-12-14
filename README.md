@@ -109,17 +109,48 @@ The six selected public PRs below were submitted through the MMZ account: three 
 
 *The full-resolution covers are conceptual illustrations, not application screenshots, verified runtime results or proof of a supported release.*
 
-## Explore the shared portfolio
+## TandemVector Labs — public project directory
 
-| Area | Start here |
+The organization is jointly stewarded by MMZ and Aliakbar Emadoddin. Original upstreams, individual authorship, licensing and release authority remain distinct. The following entries are navigation links, not claims of personal authorship or production readiness.
+
+| Project | Focus | Organization | Original upstream / distribution |
+| :--- | :--- | :--- | :--- |
+| **ChatGPT Remote Commander** | Permission-aware MCP automation for Windows and Linux | [Repository](https://github.com/TandemVector-Labs/ChatGPTRemoteCommander) | [Source](https://github.com/GOD13emad/ChatGPTRemoteCommander) |
+| **Remote Commander Browser** | Independent CEF-based desktop browser with RTL support | [Repository](https://github.com/TandemVector-Labs/remote-commander-browser-fork) | [Source](https://github.com/GOD13emad/remote-commander-browser) |
+| **Appearance Studio Core** | Desktop appearance and reversible theme customization; independently authored by Aliakbar Emadoddin | [Repository](https://github.com/TandemVector-Labs/AppearanceStudio-Core-fork) | [Source](https://github.com/GOD13emad/AppearanceStudio-Core) |
+| **Taskbar Monitor Enhanced** | Windows system-performance and taskbar monitoring | [Repository](https://github.com/TandemVector-Labs/TaskbarMonitorEnhanced) | [Source](https://github.com/GOD13emad/TaskbarMonitorEnhanced) |
+| **PersianWordAgent** | Word document formatting and RTL quality tools; binary-only distribution | [Repository](https://github.com/TandemVector-Labs/PersianWordAgent) | [Distribution](https://github.com/GOD13emad/PersianWordAgent) |
+| **FreeNetHub** | Network diagnostics and controlled connectivity | [Repository](https://github.com/TandemVector-Labs/FreeNetHub) | [Source](https://github.com/GOD13emad/FreeNetHub) |
+| **OpenInternetGateway** | Desktop connectivity and tunnel lifecycle | [Repository](https://github.com/TandemVector-Labs/OpenInternetGateway) | [Source](https://github.com/GOD13emad/OpenInternetGateway) |
+| **DirectInternetMethod** | Network diagnostics and configuration workflows | [Repository](https://github.com/TandemVector-Labs/DirectInternetMethod) | [Source](https://github.com/GOD13emad/DirectInternetMethod) |
+
+### Historical repositories and third-party forks
+
+| Repository | Provenance |
 | :--- | :--- |
-| **Research & engineering** | [TandemVector Labs](https://github.com/TandemVector-Labs) — joint engineering and software R&D |
-| **Projects & provenance** | [Public project directory](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) — upstream sources, maturity, and release locations |
-| **Desktop software** | [Remote Commander Browser — organization fork](https://github.com/TandemVector-Labs/remote-commander-browser-fork) · [Appearance Studio Core — organization fork](https://github.com/TandemVector-Labs/AppearanceStudio-Core-fork) |
-| **Developer tools** | [ChatGPT Remote Commander — shared fork](https://github.com/TandemVector-Labs/ChatGPTRemoteCommander) · [original upstream](https://github.com/GOD13emad/ChatGPTRemoteCommander) |
-| **Collaboration & security** | [Contributing](https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md) · [Governance](https://github.com/TandemVector-Labs/.github/blob/main/GOVERNANCE.md) · [Local CI & review policy](https://github.com/TandemVector-Labs/.github/blob/main/LOCAL_CI_POLICY.md) · [Security](https://github.com/TandemVector-Labs/.github/blob/main/SECURITY.md) |
+| [ChatGPTRemoteCommander-legacy](https://github.com/TandemVector-Labs/ChatGPTRemoteCommander-legacy) | Historical repository; use the current Remote Commander upstream for current release information. |
+| [LTEMonitor](https://github.com/TandemVector-Labs/LTEMonitor) | Third-party fork lineage: [original upstream](https://github.com/kruzer/LTEMonitor). |
+| [WSAGAScript](https://github.com/TandemVector-Labs/WSAGAScript) | Third-party fork lineage: [original upstream](https://github.com/WSA-Community/WSAGAScript). |
 
-These links describe **shared organizational work**, not a claim that I personally authored every listed project. The personal repositories remain the original Git upstreams and existing official release locations where documented. Each project has its own license, current acceptance status, and supported platforms.
+[Full public project directory](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) · [Governance](https://github.com/TandemVector-Labs/.github/blob/main/GOVERNANCE.md) · [Contributing](https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md) · [Local CI & review policy](https://github.com/TandemVector-Labs/.github/blob/main/LOCAL_CI_POLICY.md) · [Security](https://github.com/TandemVector-Labs/.github/blob/main/SECURITY.md)
+
+## Related engineering portfolio — Aliakbar Emadoddin
+
+Explore the public work of my TandemVector Labs co-steward, [Aliakbar Emadoddin (GOD13emad)](https://github.com/GOD13emad). His independent projects and demonstrations retain their own attribution; listing them here does not assert that I authored or contributed to each item.
+
+| Area | Projects and public evidence |
+| :--- | :--- |
+| **Mechanical and electromechanical engineering** | Permanent-magnet generator design; electromagnetic rotor/magnet studies; native SOLIDWORKS automation; finite-element and contact analysis. [Case studies](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/engineering-case-studies/README.md) |
+| **Dynamics, vibration and numerical verification** | Nine-channel FDD/EFDD/SSI operational modal analysis; COMSOL heat-transfer and fluid-mechanics reference cases; engineering validation and industrial reporting. [Case studies and limitations](https://github.com/GOD13emad/GOD13emad/blob/main/PORTFOLIO.md#selected-engineering-and-research-case-studies) |
+| **Reproducible computational demonstrations** | MATLAB three-bar truss optimization; nine-channel FDD; state-space LQR vibration control; two-DOF tuned mass damper optimization. [MATLAB example](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/matlab-three-bar-truss/README.md) · [FDD, LQR and TMD demos](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/advanced-demos/README.md) |
+| **Computer vision** | Classical synthetic OpenCV image-inspection example. [Demonstration](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/advanced-demos/opencv_inspection/README.md) |
+| **Software systems** | Desktop utilities, document automation, MCP tooling and connectivity software; original public repositories are linked in the directory above. [Software portfolio](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/software-systems/README.md) |
+| **Published research data** | Collaborative automotive driving datasets: [Runna](https://doi.org/10.17632/csncnv8wnd.2) and [Tiba](https://doi.org/10.17632/xw4shs8hyy.3). [Contributor and publisher evidence](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/peer-reviewed-and-open-research/README.md) |
+| **Additional research tracks** | Molecular dynamics and graphene; LIG resonators and energy harvesting; neural networks and Simulink; assessment software; business-process automation; connection utilities; video workflows; single-photo 3D reconstruction experiments. [Public portfolio summaries and maturity limits](https://github.com/GOD13emad/GOD13emad/blob/main/PORTFOLIO.md#additional-workstreams-identified-in-the-cross-drive-audit) |
+
+**[Explore the complete 26-track portfolio](https://github.com/GOD13emad/GOD13emad/blob/main/PORTFOLIO.md)** · **[Evidence matrix](https://github.com/GOD13emad/GOD13emad/blob/main/portfolio/EVIDENCE_MATRIX.md)**
+
+Only public descriptions and links are included. Research-stage work, synthetic demonstrations, private implementations and released products have different evidence and acceptance scopes.
 
 ## Working together
 
@@ -127,15 +158,6 @@ For PRs and Issues, follow the currently published [Governance](https://github.c
 
 The organization currently uses the GitHub handle `TandemVector-Labs`, with the shared public identity **TandemVector Labs**. The name represents a technical collaboration, not a claim of registered company status.
 
-## فارسی
-
-من **محمد محمدزاده (MMZ)**، مهندس مکانیک، دانشجوی دکتری گرایش دینامیک، کنترل و ارتعاشات و پژوهشگر تحقیق‌وتوسعه هستم. در حال حاضر در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم، دانشجوی دکتری دانشگاه سمنان و پژوهشگر شرکت پداسیس هستم و پروژه پژوهشی جایگزین خدمت را در چارچوب طرح شهید صیاد شیرازی بنیاد ملی نخبگان انجام می‌دهم.
-
-تمرکز پژوهشی من بر ادراک محیط در رباتیک، بینایی ماشین مبتنی بر داده‌های RGB-D، دینامیک و کنترل غیرخطی ربات‌ها، طراحی مشاهده‌گر اغتشاش غیرخطی (NDOB) و تخمین نیروی برهم‌کنش است. در فعالیت‌های مهندسی از مدل‌سازی ریاضی، پردازش داده‌های حسگر و شبیه‌سازی عددی برای حل مسائل کاربردی استفاده می‌کنم. زمینه‌های تخصصی دیگر من شامل طراحی مکانیکی، شبیه‌سازی چندفیزیکی و تحلیل داده‌های مهندسی است.
-
-پروژه‌های شخصی منتخب من در بخش پورتفولیو معرفی شده‌اند. همکاری نرم‌افزاری تیمی نیز به‌صورت مستقل در [TandemVector Labs](https://github.com/TandemVector-Labs)، با مدیریت مشترک من و [علی‌اکبر عمادالدین](https://github.com/GOD13emad)، ارائه شده است.
-
-برای آشنایی با پروژه‌ها و وضعیت واقعی نسخه‌ها، [فهرست پروژه‌های عمومی](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) را ببینید. مالکیت کد، مجوزها و مرجع انتشار هر پروژه در مستندات خودش مشخص است.
 
 ---
 
