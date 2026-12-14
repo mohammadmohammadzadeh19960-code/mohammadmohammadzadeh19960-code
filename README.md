@@ -29,23 +29,16 @@ Our shared portfolio brings together engineering research, developer tooling, de
 
 ## Personal engineering & research portfolio
 
-Selected projects from my mechanical engineering, doctoral research and industrial R&D experience. Research descriptions are provided at a portfolio level; proprietary models, code, experimental data and unpublished results are not distributed here.
+Selected projects in robotic perception and nonlinear control. Research descriptions are provided at a portfolio level; proprietary models, code, experimental data and unpublished results are not distributed here.
 
 | Project | Engineering scope | Methods & tools |
 | :--- | :--- | :--- |
-| **EXOPED — obstacle-adaptive trajectory planning** (ongoing doctoral research) | Integrating obstacle geometry with an existing motion planner and evaluating lower-limb exoskeleton trajectories in simulation. | MATLAB, Simulink, Gazebo, Minimum Angular Acceleration |
 | **Kinect v2 — 3D environmental perception** | RGB-D sensor calibration, obstacle segmentation and estimation of obstacle dimensions, distance and position. | Kinect v2, RGB-D image processing, computer vision |
-| **Tilting-pad thrust bearing — multiphysics simulation** (ongoing research) | Six-pad bearing modeling and analysis of lubricant-film pressure, thickness and thermal behavior. | COMSOL Multiphysics, numerical modeling, tribology |
-| **Intelligent bearing fault diagnosis** (ongoing research) | Investigation of thermal, lubrication, wear and erosion faults using simulated features and data-driven diagnostic methods. | Feature extraction, ANN, acoustic-emission analysis |
-| **Robot dynamics, control and force estimation** | MSc thesis and robotics research on multilink dynamics, nonlinear disturbance observers, adaptive control and bilateral force-feedback simulation. | MATLAB/Simulink, NDOB, adaptive control |
-| **Iranian vehicle driving-cycle development** | Analysis of real-world driving data and construction of representative driving cycles; contribution to published research datasets. | K-means, PAM, Markov transition matrices, data analysis |
-| **Non-invasive glucose sensing** | Conceptual engineering design explored in the Shahid Babaei program. | Concept development, engineering design |
-| **Cement plant automation** | PLC logic design and process simulation in a course project. | PLC, STEP 7 |
-| **Chiller and mechanical component design** | 3D assemblies, manufacturing drawings, manufacturability and production-cost considerations. | CATIA, CAD, mechanical design |
+| **Nonlinear robot control and disturbance observer (NDOB)** | MSc thesis and robotics research on multilink dynamics, nonlinear disturbance observers, adaptive control, end-effector force estimation and bilateral force-feedback simulation. | MATLAB/Simulink, NDOB, adaptive control |
 
 ### Technical toolkit
 
-**Robotics & control:** MATLAB, Simulink, dynamics, kinematics, NDOB, adaptive control · **Simulation & CAD:** COMSOL Multiphysics, Abaqus, CATIA, AutoCAD · **Data & perception:** Python, R, RGB-D, clustering, ANN · **Engineering automation:** PLC, STEP 7, Git, GitHub, software testing.
+**Robotics & control:** MATLAB, Simulink, dynamics, kinematics, NDOB, adaptive control · **Perception:** Kinect v2, RGB-D, Python, computer vision.
 
 ## TandemVector Labs — collaborative software work
 
@@ -125,7 +118,7 @@ The organization currently uses the GitHub handle `TandemVector-Labs`, with the 
 
 ## فارسی
 
-من **محمد محمدزاده (MMZ)**، مهندس مکانیک و دانشجوی دکتری مهندسی مکانیک، گرایش دینامیک، کنترل و ارتعاشات هستم. در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم و پژوهشگر تحقیق‌وتوسعه شرکت پداسیس هستم. پروژه‌های شخصی من شامل رباتیک توانبخشی و EXOPED، بینایی ماشین و Kinect v2، شبیه‌سازی و عیب‌یابی یاتاقان تراست تیلتینگ‌پد، کنترل و تخمین نیروی ربات، تحلیل سیکل رانندگی، اتوماسیون صنعتی و طراحی مکانیکی است. همکاری نرم‌افزاری تیمی در بخش جداگانه سازمان معرفی شده است. به همراه [علی‌اکبر عمادالدین](https://github.com/GOD13emad) در مدیریت مشترک [TandemVector Labs](https://github.com/TandemVector-Labs) مشارکت دارم.
+من **محمد محمدزاده (MMZ)**، مهندس مکانیک و دانشجوی دکتری مهندسی مکانیک، گرایش دینامیک، کنترل و ارتعاشات هستم. در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم و پژوهشگر تحقیق‌وتوسعه شرکت پداسیس هستم. پروژه‌های شخصی معرفی‌شده در این صفحه شامل پردازش سه‌بعدی و بینایی ماشین با Kinect v2 و کنترل غیرخطی ربات، طراحی مشاهده‌گر اغتشاش غیرخطی (NDOB) و تخمین نیروی انتهای بازو هستند. همکاری نرم‌افزاری تیمی در بخش جداگانه سازمان معرفی شده است. به همراه [علی‌اکبر عمادالدین](https://github.com/GOD13emad) در مدیریت مشترک [TandemVector Labs](https://github.com/TandemVector-Labs) مشارکت دارم.
 
 برای آشنایی با پروژه‌ها و وضعیت واقعی نسخه‌ها، [فهرست پروژه‌های عمومی](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) را ببینید. مالکیت کد، مجوزها و مرجع انتشار هر پروژه در مستندات خودش مشخص است.
 
