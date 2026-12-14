@@ -11,8 +11,8 @@
 </td>
 <td valign="middle">
   <strong>Mechanical Engineer | PhD Candidate in Mechanical Engineering</strong><br>
-  R&amp;D Researcher · Dynamics &amp; Control · Robotics · Multiphysics Simulation · Applied AI<br><br>
-  Doctoral research at Tarbiat Modares University; PhD studies at Semnan University; mechanical R&amp;D research at Pedasys.<br><br>
+  Mechanical R&amp;D Researcher · Dynamics &amp; Control · Robotics · Computer Vision<br><br>
+  Doctoral research at Tarbiat Modares University | PhD studies at Semnan University | R&amp;D at Pedasys.<br><br>
   <a href="https://github.com/TandemVector-Labs">TandemVector Labs</a> ·
   <a href="https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md">Explore projects</a> ·
   <a href="https://github.com/TandemVector-Labs/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
@@ -21,11 +21,22 @@
 </tr>
 </table>
 
-## About
+## About me
 
-I am a mechanical engineer and PhD candidate specializing in **dynamics, control and vibration**, with research experience in rehabilitation robotics, industrial simulation, mechanical design and data-driven engineering. My personal engineering portfolio is presented below, separately from my collaborative software work. Alongside [Aliakbar Emadoddin](https://github.com/GOD13emad), I am one of the two GitHub organization owners of **[TandemVector Labs](https://github.com/TandemVector-Labs)**.
+I am a **Mechanical Engineer, PhD candidate and R&D researcher** specializing in dynamics, control and vibration. I am currently conducting doctoral research at **Tarbiat Modares University** while pursuing my PhD at **Semnan University**, where I also earned my MSc in Mechanical Engineering (Applied Design).
 
-Our shared portfolio brings together engineering research, developer tooling, desktop experiences, and connectivity software. We emphasize reproducible work, clear technical documentation, responsible collaboration, and honest statements about project maturity.
+My research focuses on integrating robotic perception with motion planning and advanced control. I work on RGB-D computer vision, nonlinear robot dynamics, disturbance-observer design and interaction-force estimation, combining mathematical modeling, sensor-data processing and numerical simulation to address engineering problems.
+
+### Current professional roles
+
+- **Doctoral researcher — Tarbiat Modares University:** robotic perception and obstacle-adaptive motion planning for rehabilitation robotics.
+- **PhD candidate — Semnan University:** mechanical engineering, dynamics, control and vibration.
+- **Mechanical R&D researcher — Pedasys:** applied research in rehabilitation robotics and intelligent engineering systems.
+- **Researcher — National Elites Foundation, Sayyad Shirazi Program:** research-based alternative military service project in mechanical engineering.
+
+My broader engineering background includes mechanical design, multiphysics simulation and data-driven analysis. I am interested in translating research methods into practical, reproducible engineering solutions.
+
+Alongside [Aliakbar Emadoddin](https://github.com/GOD13emad), I am one of the two GitHub organization owners of **[TandemVector Labs](https://github.com/TandemVector-Labs)**, where our collaborative software work is distinct from my personal research portfolio.
 
 ## Personal engineering & research portfolio
 
@@ -118,7 +129,11 @@ The organization currently uses the GitHub handle `TandemVector-Labs`, with the 
 
 ## فارسی
 
-من **محمد محمدزاده (MMZ)**، مهندس مکانیک و دانشجوی دکتری مهندسی مکانیک، گرایش دینامیک، کنترل و ارتعاشات هستم. در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم و پژوهشگر تحقیق‌وتوسعه شرکت پداسیس هستم. پروژه‌های شخصی معرفی‌شده در این صفحه شامل پردازش سه‌بعدی و بینایی ماشین با Kinect v2 و کنترل غیرخطی ربات، طراحی مشاهده‌گر اغتشاش غیرخطی (NDOB) و تخمین نیروی انتهای بازو هستند. همکاری نرم‌افزاری تیمی در بخش جداگانه سازمان معرفی شده است. به همراه [علی‌اکبر عمادالدین](https://github.com/GOD13emad) در مدیریت مشترک [TandemVector Labs](https://github.com/TandemVector-Labs) مشارکت دارم.
+من **محمد محمدزاده (MMZ)**، مهندس مکانیک، دانشجوی دکتری گرایش دینامیک، کنترل و ارتعاشات و پژوهشگر تحقیق‌وتوسعه هستم. در حال حاضر در دانشگاه تربیت مدرس فعالیت پژوهشی دکتری دارم، دانشجوی دکتری دانشگاه سمنان و پژوهشگر شرکت پداسیس هستم و پروژه پژوهشی جایگزین خدمت را در چارچوب طرح شهید صیاد شیرازی بنیاد ملی نخبگان انجام می‌دهم.
+
+تمرکز پژوهشی من بر ادراک محیط در رباتیک، بینایی ماشین مبتنی بر داده‌های RGB-D، دینامیک و کنترل غیرخطی ربات‌ها، طراحی مشاهده‌گر اغتشاش غیرخطی (NDOB) و تخمین نیروی برهم‌کنش است. در فعالیت‌های مهندسی از مدل‌سازی ریاضی، پردازش داده‌های حسگر و شبیه‌سازی عددی برای حل مسائل کاربردی استفاده می‌کنم. زمینه‌های تخصصی دیگر من شامل طراحی مکانیکی، شبیه‌سازی چندفیزیکی و تحلیل داده‌های مهندسی است.
+
+پروژه‌های شخصی منتخب من در بخش پورتفولیو معرفی شده‌اند. همکاری نرم‌افزاری تیمی نیز به‌صورت مستقل در [TandemVector Labs](https://github.com/TandemVector-Labs)، با مدیریت مشترک من و [علی‌اکبر عمادالدین](https://github.com/GOD13emad)، ارائه شده است.
 
 برای آشنایی با پروژه‌ها و وضعیت واقعی نسخه‌ها، [فهرست پروژه‌های عمومی](https://github.com/TandemVector-Labs/.github/blob/main/PROJECT_CATALOG.md) را ببینید. مالکیت کد، مجوزها و مرجع انتشار هر پروژه در مستندات خودش مشخص است.
 
